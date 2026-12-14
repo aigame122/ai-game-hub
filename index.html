@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Game Hub & AI-OS — Сборник игр и ОС с живым локальным ИИ</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: #0a0e14;
+      color: #e6edf3;
+      line-height: 1.6;
+    }
+    .hero {
+      text-align: center;
+      padding: 75px 20px 60px;
+      background: radial-gradient(circle at top, #172336 0%, #0a0e14 70%);
+      border-bottom: 1px solid #1f2937;
+    }
+    .badge {
+      display: inline-block;
+      background: rgba(88, 166, 255, 0.15);
+      color: #58a6ff;
+      border: 1px solid rgba(88, 166, 255, 0.4);
+      padding: 6px 16px;
+      border-radius: 20px;
+      font-size: 14px;
+      font-weight: 600;
+      margin-bottom: 20px;
+    }
+    h1 {
+      font-size: 46px;
+      margin: 0 0 16px;
+      background: linear-gradient(90deg, #58a6ff, #a371f7);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .subtitle {
+      font-size: 19px;
+      color: #9ba3af;
+      max-width: 720px;
+      margin: 0 auto 36px;
+    }
+    .main-download {
+      margin-bottom: 20px;
+    }
+    .btn-download {
+      display: inline-block;
+      background: #238636;
+      color: #ffffff;
+      padding: 18px 40px;
+      font-size: 20px;
+      font-weight: bold;
+      border-radius: 12px;
+      text-decoration: none;
+      box-shadow: 0 4px 24px rgba(35, 134, 54, 0.45);
+      transition: 0.2s;
+    }
+    .btn-download:hover {
+      background: #2ea043;
+      transform: translateY(-2px);
+    }
+    .social-buttons {
+      display: flex;
+      gap: 12px;
+      justify-content: center;
+      flex-wrap: wrap;
+      margin-top: 16px;
+    }
+    .btn-link {
+      background: #161b22;
+      color: #e6edf3;
+      border: 1px solid #30363d;
+      padding: 12px 22px;
+      font-size: 15px;
+      font-weight: 600;
+      border-radius: 10px;
+      text-decoration: none;
+      transition: 0.2s;
+    }
+    .btn-link:hover {
+      border-color: #58a6ff;
+      background: #1f2937;
+    }
+    .btn-mods {
+      background: rgba(163, 113, 247, 0.12);
+      color: #d2a8ff;
+      border: 1px solid rgba(163, 113, 247, 0.4);
+    }
+    .btn-mods:hover {
+      border-color: #a371f7;
+      background: rgba(163, 113, 247, 0.22);
+    }
+    .specs {
+      margin-top: 24px;
+      font-size: 14px;
+      color: #8b949e;
+    }
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 50px 20px;
+    }
+    h2 {
+      text-align: center;
+      font-size: 30px;
+      margin-bottom: 36px;
+      color: #f0f6fc;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: #11161f;
+      border: 1px solid #21262d;
+      border-radius: 12px;
+      padding: 24px;
+      transition: 0.2s;
+    }
+    .card:hover {
+      border-color: #58a6ff;
+      transform: translateY(-3px);
+    }
+    .card h3 {
+      margin: 0 0 10px;
+      color: #58a6ff;
+      font-size: 20px;
+    }
+    .card p {
+      margin: 0;
+      color: #9ba3af;
+      font-size: 15px;
+    }
+    footer {
+      text-align: center;
+      padding: 30px 20px;
+      border-top: 1px solid #1f2937;
+      color: #6e7681;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="hero">
+    <div class="badge">🤖 100% создано с помощью ИИ • Локальная нейросеть внутри</div>
+    <h1>AI Game Hub & AI-OS</h1>
+    <p class="subtitle">
+      Уникальный сборник из 7 игр и виртуальная операционная система со встроенным искусственным интеллектом. Общайся с персонажами, торгуйся на барахолке и проходи сюжет с живой нейросетью прямо на своём ПК — без интернета!
+    </p>
+
+    <div class="main-download">
+      <!-- ЗАМЕНИ ССЫЛКУ НИЖЕ НА ТОЧНУЮ ПРЯМУЮ ССЫЛКУ НА ТВОЙ .EXE ИЗ RELEASES -->
+      <a href="https://github.com" class="btn-download">⬇ Скачать для Windows (.exe)</a>
+    </div>
+
+    <div class="social-buttons">
+      <!--t.me/aigamehub_ru-->
+      <a href="https://t.me" target="_blank" class="btn-link">✈ Telegram-канал</a>
+      
+      <!-- ВСТАВЬ СЮДА ССЫЛКУ НА СВОЙ TIKTOK -->
+      <a href="https://tiktok.com" target="_blank" class="btn-link">🎵 TikTok</a>
+
+      <!-- КНОПКА ПОД БУДУЩУЮ БИБЛИОТЕКУ МОДОВ -->
+      <a href="#mods" onclick="alert('Библиотека модов скоро откроется! Следи за обновлениями в Telegram.'); return false;" class="btn-link btn-mods">🧩 Библиотека модов (Скоро)</a>
+    </div>
+
+    <div class="specs">
+      Всё в одном файле (нейросеть уже вшита) • Windows 10/11 (64-bit) • Минимум: 4 ГБ VRAM / 8 ГБ ОЗУ
+    </div>
+  </div>
+
+  <div class="container">
+    <h2>Что ждёт тебя внутри сборника</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>🖥 Виртуальный ПК (AI-OS)</h3>
+        <p>Рабочий стол с мессенджером, музыкальной студией DAW, конструктором мини-игр на ИИ и апгрейдом железа, влияющим на FPS в играх.</p>
+      </div>
+      <div class="card">
+        <h3>🛒 Барахолка с Дядей Геной</h3>
+        <p>Жёсткий торг за комплектующие с ИИ-продавцом, который помнит контекст спора и скидывает цену только за железные аргументы.</p>
+      </div>
+      <div class="card">
+        <h3>🌆 Vice & Grove</h3>
+        <p>2D-экшен с открытым миром: 6 героев, тачки, трюки на BMX, покупка бизнесов, 4 главы сюжета и свободные диалоги с жителями.</p>
+      </div>
+      <div class="card">
+        <h3>🕵️ Допрос девианта</h3>
+        <p>Детективный триллер с допросом андроида под управлением нейросети, шкалой паники и 5 разными концовками.</p>
+      </div>
+      <div class="card">
+        <h3>🧪 Физическая песочница</h3>
+        <p>Эксперименты с интерактивными манекенами, которые реагируют на твои действия живыми репликами и озвучкой от ИИ.</p>
+      </div>
+      <div class="card">
+        <h3>⚔️ RPG, Дуэли, Тень и Экстрим</h3>
+        <p>Мрачная текстовая RPG с ИИ-мастером, ковбойские перестрелки, ч/б платформер и гонки на BMX и лыжах.</p>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    AI Game Hub & AI-OS • Локальный искусственный интеллект без интернета и подписок
+  </footer>
+
+</body>
+</html>
